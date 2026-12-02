@@ -1,0 +1,23 @@
+Flask==3.0.3
+Flask-Cors==4.0.1
+Flask-SQLAlchemy==3.1.1
+Flask-JWT-Extended==4.6.0
+SQLAlchemy==2.0.36
+PyMySQL==1.1.1
+python-dotenv==1.0.1
+Werkzeug==3.0.6
+pytest==8.3.3
+numpy==1.26.4
+scipy==1.14.1
+scikit-learn==1.5.2
+joblib==1.4.2
+requests==2.32.3
+cryptography==43.0.3
+torch==2.5.1
+
+# Installed by the speech-to-text setup step. Imported lazily.
+# pip install -r requirements-stt.txt
+# transformers==4.46.3
+
+# Installed by the Firebase setup step. Imported lazily.
+# pip install firebase-admin==6.5.0
